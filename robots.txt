@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://toros-digital.vercel.app/sitemap.xml
