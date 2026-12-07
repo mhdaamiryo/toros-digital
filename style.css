@@ -326,3 +326,17 @@
  .hero-foot{margin-top:28px}
 }
 @media(prefers-reduced-motion:reduce){.browser-card,.ad-float-card,.motion-glow,.ad-chart i{animation:none}}
+
+
+/* CONSISTENT VECTOR DECORATIVE ICONS — avoid platform emoji substitution */
+.icon-spark{display:inline-block;width:1em;height:1em;vertical-align:-.12em;flex:0 0 auto;color:currentColor;fill:currentColor}
+.asterisk .icon-spark{width:1em;height:1em}
+.poster-shape .icon-spark{width:1em;height:1em;filter:drop-shadow(0 12px 25px #9e702d30)}
+.ticker-track .icon-spark{width:.8em;height:.8em;vertical-align:-.04em}
+.form-kicker .icon-spark{width:20px;height:20px}
+.motion-tag .icon-spark{width:1em;height:1em}
+.review-stars{display:inline-flex;align-items:center;gap:3px;color:var(--gold2)}
+.review-star-icon{display:block;width:17px;height:17px;flex:0 0 auto;fill:currentColor}
+@media(max-width:600px){
+ .review-star-icon{width:14px;height:14px}
+}
