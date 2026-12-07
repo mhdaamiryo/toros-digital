@@ -345,3 +345,32 @@
 /* Consistent external/link arrow icon — avoids emoji-style glyphs on phones */
 .icon-arrow{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:0 0 auto;color:currentColor}
 .nav-cta .icon-arrow,.text-link .icon-arrow,.service-icon .icon-arrow,.project-info>span .icon-arrow,.contact-methods b .icon-arrow,.submit-btn .icon-arrow,.footer-columns a .icon-arrow{width:1em;height:1em}
+
+
+/* MOBILE HERO REWORK — compact, confident first impression */
+@media(max-width:600px){
+ .hero{min-height:0;padding:82px 20px 25px;background:radial-gradient(ellipse at 78% 35%,rgba(190,145,65,.12),transparent 48%),radial-gradient(ellipse at 8% 85%,rgba(190,145,65,.06),transparent 42%),#080808}
+ /* The header already carries the full brand mark; avoid repeating it in the hero. */
+ .hero-logo-lockup{display:none}
+ .hero-content{margin-top:42px}
+ .eyebrow{max-width:290px;margin-bottom:17px;font-size:8px;line-height:1.7}
+ .hero h1{max-width:100%;font-size:clamp(43px,11.6vw,59px);line-height:.94;letter-spacing:-.078em;overflow-wrap:normal}
+ .hero-bottom{margin-top:19px}
+ .hero-bottom p{max-width:34ch;font-size:12px;line-height:1.7;color:#c5c0b7}
+ .hero-motion-lab{order:3;height:190px;margin:29px 0 0;width:100%;opacity:1}
+ .hero-foot{order:4;margin-top:22px;padding-top:13px;border-top:1px solid #c99b4833}
+ .hero-art{top:20%;right:-48%;opacity:.17}
+ .browser-card{right:9%;width:76%}
+ .ad-float-card{right:1%;bottom:0;width:47%}
+}
+@media(max-width:370px){
+ .hero{padding-left:16px;padding-right:16px}
+ .hero-content{margin-top:36px}
+ .hero h1{font-size:clamp(40px,11.4vw,46px)}
+ .hero-motion-lab{height:170px}
+ .nav-cta{font-size:6px}
+}
+/* Keep vector arrows unboxed and inherit the site's gold/white colour. */
+.nav-cta .icon-arrow{display:inline-block;width:12px;height:12px;color:currentColor;background:none;border:0;filter:none}
+.nav-cta span{display:inline-flex;align-items:center;justify-content:center;padding-left:8px;background:none}
+.browser-top>b .icon-arrow,.browser-button .icon-arrow,.ad-card-head .icon-arrow{background:none;filter:none;color:currentColor}
