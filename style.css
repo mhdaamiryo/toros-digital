@@ -537,3 +537,20 @@ body.modal-open{overflow:hidden}
 .process-grid-compact h3{margin:17px 0 8px}
 .process-grid-compact p{max-width:34ch;font-size:12px;line-height:1.7}
 @media(max-width:650px){.process-grid-compact{grid-template-columns:1fr;gap:10px;margin-top:24px}.process-grid-compact>div{padding:17px 16px}.process-grid-compact h3{margin:10px 0 5px}}
+
+
+/* ABOUT SECTION — subtle floating studio details */
+.intro{overflow:hidden}
+.about-floating{position:absolute;z-index:1;display:flex;align-items:center;gap:10px;color:rgba(240,209,138,.72);font:8px var(--mono);letter-spacing:.16em;pointer-events:none;white-space:nowrap}
+.about-float-top{top:165px;right:6vw;animation:aboutDrift 7s ease-in-out infinite}
+.about-float-dot{width:6px;height:6px;border-radius:50%;background:var(--gold2);box-shadow:0 0 13px rgba(240,209,138,.7)}
+.about-float-side{right:5.3vw;top:56%;flex-direction:column;gap:9px;writing-mode:vertical-rl;opacity:.65;animation:aboutDrift 8s ease-in-out -2s infinite}
+.about-float-side i{display:block;width:1px;height:38px;background:linear-gradient(transparent,var(--gold2),transparent)}
+.about-orbit-mark{position:absolute;width:190px;height:190px;right:11%;bottom:7%;border:1px solid rgba(201,155,72,.12);border-radius:50%;pointer-events:none}
+.about-orbit-mark:before,.about-orbit-mark:after{content:"";position:absolute;border:1px solid rgba(201,155,72,.1);border-radius:50%;inset:17px}
+.about-orbit-mark:after{inset:36px;border-style:dashed;animation:spin 42s linear infinite}
+.about-orbit-mark span{position:absolute;width:5px;height:5px;right:22px;top:34px;border-radius:50%;background:var(--gold2);box-shadow:0 0 12px rgba(240,209,138,.65)}
+@keyframes aboutDrift{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,-9px,0)}}
+@media(max-width:900px){.about-float-top{right:5vw;top:145px}.about-float-side{right:3vw}.about-orbit-mark{right:8%;width:145px;height:145px}}
+@media(max-width:650px){.about-float-top{top:132px;right:5vw;font-size:7px;letter-spacing:.1em}.about-float-side{display:none}.about-orbit-mark{width:105px;height:105px;right:-22px;bottom:4%;opacity:.7}.intro-grid{position:relative;z-index:1}}
+@media(prefers-reduced-motion:reduce){.about-float-top,.about-float-side,.about-orbit-mark:after{animation:none!important}}
