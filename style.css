@@ -340,3 +340,8 @@
 @media(max-width:600px){
  .review-star-icon{width:14px;height:14px}
 }
+
+
+/* Consistent external/link arrow icon — avoids emoji-style glyphs on phones */
+.icon-arrow{display:inline-block;width:1em;height:1em;vertical-align:-.14em;flex:0 0 auto;color:currentColor}
+.nav-cta .icon-arrow,.text-link .icon-arrow,.service-icon .icon-arrow,.project-info>span .icon-arrow,.contact-methods b .icon-arrow,.submit-btn .icon-arrow,.footer-columns a .icon-arrow{width:1em;height:1em}
