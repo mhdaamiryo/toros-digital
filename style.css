@@ -528,3 +528,12 @@ body.modal-open{overflow:hidden}
  .nav .nav-cta .icon-arrow{width:12px;height:12px;flex:0 0 12px}
 }
 @media(max-width:370px){.nav .nav-cta{font-size:6.5px;padding:0 8px!important;gap:5px}}
+
+
+/* SHORTER HOMEPAGE: concise intro and three-stage workflow */
+.process-grid-compact{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:38px}
+.process-grid-compact>div{padding:22px 20px;min-height:0;border-top:1px solid rgba(201,155,72,.45);background:linear-gradient(180deg,rgba(201,155,72,.045),transparent 75%)}
+.process-grid-compact>div>b{font-size:8px;letter-spacing:.1em;color:var(--gold2)}
+.process-grid-compact h3{margin:17px 0 8px}
+.process-grid-compact p{max-width:34ch;font-size:12px;line-height:1.7}
+@media(max-width:650px){.process-grid-compact{grid-template-columns:1fr;gap:10px;margin-top:24px}.process-grid-compact>div{padding:17px 16px}.process-grid-compact h3{margin:10px 0 5px}}
